@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Terms(){return <main className="auth"><Link className="brand" href="/">LOOP<span>.</span></Link><section><h1>Platform policies</h1><p>Before public launch, LOOP needs reviewed Terms of Service, Privacy Policy, Community Guidelines, Copyright/DMCA process, Advertiser Terms and Creator Monetization Terms.</p><p>Do not launch payments or creator payouts until these policies, tax handling, moderation and legal requirements are reviewed for your operating country.</p><Link href="/">← Back to LOOP</Link></section></main>}
